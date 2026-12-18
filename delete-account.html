@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request deletion of your Noor app account and leaderboard data.">
+  <title>حذف الحساب والبيانات | نور</title>
+  <style>
+    :root { color-scheme: light; --ink: #20342d; --muted: #64736c; --accent: #123c31; --line: #e3ded1; --paper: #fffdf8; --wash: #f7f5ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--wash); color: var(--ink); font: 17px/1.8 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(760px, calc(100% - 32px)); margin: 32px auto; padding: clamp(22px, 5vw, 44px); background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 8px 28px #20342d12; }
+    h1, h2 { line-height: 1.4; }
+    h1 { margin-top: 0; font-size: clamp(28px, 5vw, 38px); }
+    h2 { margin-top: 30px; font-size: 22px; }
+    p, li { max-width: 72ch; }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    .button { display: inline-block; margin: 8px 0; padding: 12px 20px; border-radius: 12px; background: var(--accent); color: white; text-decoration: none; font-weight: 700; }
+    .note { color: var(--muted); }
+    .lang { direction: ltr; text-align: left; border-top: 1px solid var(--line); margin-top: 44px; padding-top: 24px; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>حذف حساب نور وبيانات الترتيب</h1>
+  <p>تُفعّل مشاركة التسبيح افتراضياً باسم مستعار عشوائي، ويمكنك إيقافها من صفحة الإحصائيات والسجل. يمكنك حذف حساب الترتيب وبياناته من داخل التطبيق أو طلب الحذف هنا. مشاركة صفحات القرآن منفصلة ومتوقفة افتراضياً.</p>
+
+  <h2>الحذف من داخل التطبيق</h2>
+  <ol>
+    <li>افتح صفحة «الإحصائيات والسجل» من قائمة التطبيق.</li>
+    <li>أوقف المشاركة في الترتيب العام. يحذف التطبيق اسم المستخدم والنتائج العامة، ويطلب حذف حساب Firebase المجهول المرتبط بها.</li>
+  </ol>
+
+  <h2>إرسال طلب حذف عبر الويب</h2>
+  <p>أرسل طلباً من بريدك الإلكتروني يتضمن اسم المستخدم العام الذي تريد حذفه واسم التطبيق «نور». لا ترسل كلمة مرور أو رمز تحقق؛ فالتطبيق لا يطلبهما.</p>
+  <p><a class="button" href="mailto:m.derhourhi@gmail.com?subject=Noor%20account%20and%20data%20deletion%20request">إرسال طلب حذف البيانات</a></p>
+  <p class="note">سنستخدم الاسم المستعار لتحديد ملف الترتيب والنتائج المرتبطة به وحذفها من Firebase. إذا لم تُزامَن مشاركتك بعد، فقد لا يكون ملف عام قد أُنشئ.</p>
+
+  <h2>ما الذي يُحذف؟</h2>
+  <p>يشمل الطلب اسم المستخدم وملف الترتيب ونتائج التسبيح وصفحات القرآن المرتبطة به، إضافة إلى معرّف حساب Firebase المجهول إذا بقي بعد إيقاف المشاركة. لا تُحفظ المفضلة أو سجل القراءة المحلي على خوادمنا؛ احذفها من الجهاز بمسح بيانات التطبيق أو إلغاء تثبيته.</p>
+  <p>تُحذف بيانات الترتيب عند معالجة الطلب، باستثناء ما قد يلزم الاحتفاظ به مؤقتاً لأمن الخدمة أو الامتثال للمتطلبات القانونية. تواصل عبر <a href="mailto:m.derhourhi@gmail.com">m.derhourhi@gmail.com</a> إذا احتجت متابعة طلبك.</p>
+  <p><a href="./">سياسة الخصوصية لتطبيق نور</a></p>
+
+  <section class="lang" lang="en" aria-labelledby="en-title">
+    <h1 id="en-title">Delete your Noor account and leaderboard data</h1>
+    <p>Tasbeeh sharing is enabled by default with a random pseudonym, and you can turn it off in Statistics and history. You can delete leaderboard data in the app or request deletion here. Quran page sharing is separate and off by default.</p>
+
+    <h2>Delete in the app</h2>
+    <ol>
+      <li>Open “Statistics and history” from the app menu.</li>
+      <li>Turn off public leaderboard participation. The app removes your public username and results and requests deletion of the associated anonymous Firebase account.</li>
+    </ol>
+
+    <h2>Request deletion on the web</h2>
+    <p>Email us with the public username you want deleted and the app name “Noor”. Do not send a password or verification code; the app does not use either.</p>
+    <p><a class="button" href="mailto:m.derhourhi@gmail.com?subject=Noor%20account%20and%20data%20deletion%20request">Email a deletion request</a></p>
+    <p class="note">We use the pseudonym to locate and delete the associated leaderboard profile and results from Firebase. If your participation has not synced yet, a public profile may not have been created.</p>
+
+    <h2>What is deleted?</h2>
+    <p>The request covers your username, leaderboard profile, related tasbeeh and Quran page results, and the anonymous Firebase account identifier if it remains after you opt out. Favorites and reading history are stored locally, not on our servers; clear app storage or uninstall the app to remove them from your device.</p>
+    <p>Leaderboard data is deleted when the request is processed, except for data that may need temporary retention for service security or legal compliance. For help with a request, contact <a href="mailto:m.derhourhi@gmail.com">m.derhourhi@gmail.com</a>.</p>
+    <p><a href="./">Noor privacy policy</a></p>
+  </section>
+
+  <footer>Morad Derhourhi · <a href="mailto:m.derhourhi@gmail.com">m.derhourhi@gmail.com</a></footer>
+</main>
+</body>
+</html>
